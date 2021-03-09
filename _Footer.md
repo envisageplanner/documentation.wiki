@@ -1,1 +1,0 @@
-![Hi](../../assets/logo.png)
