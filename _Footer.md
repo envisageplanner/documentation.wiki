@@ -1,1 +1,1 @@
-![](assetts/logo.png)
+![Hi](../../assets/logo.png)
